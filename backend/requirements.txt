@@ -16,4 +16,4 @@ passlib[bcrypt]
 python-jose[cryptography]
 
 
-psycopg[binary]==3.2.3
+psycopg[binary]==3.3.3
