@@ -1,0 +1,54 @@
+# === Python / FastAPI Backend ===
+venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.env
+.env.*
+frontend/vite-project/node_modules/
+*.pyc
+frontend/vite-project/dist/
+
+
+
+
+
+
+# === Node.js / React Frontend ===
+node_modules/
+dist/
+.vite/
+build/
+*.log
+
+# === Databases ===
+*.db
+*.sqlite3
+diagnosis.db
+
+# === FAISS Vector DB Files ===
+*.bin
+*.pkl
+
+# === IDE / Editor / Tooling ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === OS Generated Files ===
+.DS_Store
+Thumbs.db
+
+# === Misc Build/Test Files ===
+*.swp
+*.bak
+*.tmp
+coverage/
+*.cover
+coverage.xml
+*.orig
+.history/
+jest-coverage/
+*.test.js.snap

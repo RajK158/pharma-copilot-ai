@@ -1,0 +1,62 @@
+[
+  {
+    "symptoms": "fever cough tiredness body pain mild headache",
+    "diagnosis": "flu"
+  },
+  {
+    "symptoms": "chest pain shortness of breath sweating dizziness",
+    "diagnosis": "possible cardiac issue"
+  },
+  {
+    "symptoms": "headache nausea vomiting sensitivity to light",
+    "diagnosis": "migraine"
+  },
+  {
+    "symptoms": "fever sore throat runny nose cough",
+    "diagnosis": "upper respiratory infection"
+  },
+  {
+    "symptoms": "abdominal pain diarrhea vomiting dehydration",
+    "diagnosis": "gastroenteritis"
+  },
+  {
+    "symptoms": "persistent cough wheezing shortness of breath chest tightness",
+    "diagnosis": "asthma exacerbation"
+  },
+  {
+    "symptoms": "high fever chills productive cough chest discomfort",
+    "diagnosis": "pneumonia"
+  },
+  {
+    "symptoms": "frequent urination increased thirst fatigue blurred vision",
+    "diagnosis": "possible diabetes"
+  },
+  {
+    "symptoms": "joint pain swelling morning stiffness fatigue",
+    "diagnosis": "rheumatoid arthritis"
+  },
+  {
+    "symptoms": "weight loss palpitations sweating tremors anxiety",
+    "diagnosis": "hyperthyroidism"
+  },
+  {
+    "symptoms": "tight chest discomfort breathing difficulty cold sweat lightheadedness",
+    "diagnosis": "possible cardiac issue"
+  },
+  {
+    "symptoms": "pressure in chest trouble breathing clammy skin feeling faint",
+    "diagnosis": "possible cardiac issue"
+  },
+  {
+    "symptoms": "throbbing head pain light sensitivity queasiness",
+    "diagnosis": "migraine"
+  },
+  {
+    "symptoms": "loose stools stomach cramps throwing up dry mouth",
+    "diagnosis": "gastroenteritis"
+  },
+  {
+    "symptoms": "noisy breathing chest tightness trouble exhaling",
+    "diagnosis": "asthma exacerbation"
+  }
+]
