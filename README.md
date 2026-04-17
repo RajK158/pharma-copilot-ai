@@ -47,15 +47,6 @@ Pharma Copilot solves this by offering an AI-powered assistant that streamlines 
 
 > All screenshots below are sized consistently for a clean README.
 
-### 1️⃣ Create Account / Login  
-Doctors register and sign in securely.  
-
-<img src="https://github.com/user-attachments/assets/17a8fd0c-7ddb-402a-bb7c-bf1307951311" width="700" alt="Pharma Copilot UI Screenshot" />
-<br/>
-
-<img src="https://github.com/user-attachments/assets/4290f9dc-ffd6-4fe5-a8ec-2df7098c07cb" width="700" alt="Login screen" />
-
----
 
 ### 2️⃣ Doctor Dashboard – Overview  
 Shows total patients, AI turnaround time, success rate, and recent diagnoses.  
