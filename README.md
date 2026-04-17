@@ -154,4 +154,4 @@ npm run dev
 ---
 
 Thanks <br>
--akundur17@gmail.com 
+-rajkundur58@gmail.com 
